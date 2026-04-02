@@ -1,0 +1,17 @@
+# Task Management System — Dependencies
+#
+# This project uses Python's standard library exclusively.
+# No third-party packages are required.
+#
+# Python >= 3.8 is required.
+#
+# Standard library modules used:
+#   - sqlite3       (database)
+#   - http.server   (REST API server)
+#   - json          (request/response serialisation)
+#   - re            (URL routing)
+#   - urllib.parse  (query-string parsing)
+#   - dataclasses   (Task model)
+#   - datetime      (date validation)
+#   - os, sys       (filesystem & runtime)
+#   - threading     (used in tests only)
